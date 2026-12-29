@@ -1,11 +1,8 @@
 Package: play9-os
-Version: 1.0.2-main
+Version: 1.0.3-main
 Architecture: all
 Maintainer: LTS-N <labtecsev.n@gmail.com>
 Depends: cage, chromium, python3, systemd, python3-bottle, mednafen
 Section: misc
 Priority: optional
-Description: Play9 OS desktop shell and services
- Play9 OS system package. It provides the xross9 graphical shell
- and the services to run it: a local HTTP server, a Chromium kiosk
- client under Cage, and a key listener.
+Description: play9 OS' system package.
