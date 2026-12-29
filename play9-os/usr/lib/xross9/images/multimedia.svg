@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <mask id="film">
+      <rect width="128" height="128" fill="black"/>
+      <rect x="18" y="36" width="92" height="56" rx="7" fill="white"/>
+      <g fill="black">
+        <rect x="29" y="44" width="9" height="7" rx="2"/>
+        <rect x="46" y="44" width="9" height="7" rx="2"/>
+        <rect x="63" y="44" width="9" height="7" rx="2"/>
+        <rect x="80" y="44" width="9" height="7" rx="2"/>
+        <rect x="97" y="44" width="9" height="7" rx="2"/>
+        <rect x="29" y="77" width="9" height="7" rx="2"/>
+        <rect x="46" y="77" width="9" height="7" rx="2"/>
+        <rect x="63" y="77" width="9" height="7" rx="2"/>
+        <rect x="80" y="77" width="9" height="7" rx="2"/>
+        <rect x="97" y="77" width="9" height="7" rx="2"/>
+        <path d="M57 53 L57 75 L78 64 Z"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="128" height="128" fill="white" mask="url(#film)"/>
+</svg>

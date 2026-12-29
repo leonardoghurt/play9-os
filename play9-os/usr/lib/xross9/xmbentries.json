@@ -1,0 +1,39 @@
+[
+    {
+        "name": "Settings",
+        "image": "images/settings.svg",
+        "entries": []
+    },
+    {
+        "name": "Games",
+        "image": "images/games.svg",
+        "entries": []
+    },
+    {
+        "name": "Internet",
+        "image": "images/internet.svg",
+        "entries": [
+            {
+                "name": "Google",
+                "image": "images/google.svg",
+                "url": "https://www.google.com"
+            },
+            {
+                "name": "Wikipedia",
+                "image": "images/wikipedia.svg",
+                "url": "https://www.wikipedia.org"
+            }
+        ]
+    },
+    {
+        "name": "Multimedia",
+        "image": "images/multimedia.svg",
+        "entries": [
+            {
+                "name": "socialTV",
+                "image": "images/socialtv.svg",
+                "url": "http://socialtv.rf.gd/"
+            }
+        ]
+    }
+]

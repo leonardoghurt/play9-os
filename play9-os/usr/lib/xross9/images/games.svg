@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <mask id="pad">
+      <rect width="128" height="128" fill="black"/>
+      <path d="M38 42 C27 42 19 50 18 62 L15 84 C14 95 24 102 33 97 L45 89 C49 87 52 86 57 86 L71 86 C76 86 79 87 83 89 L95 97 C104 102 114 95 113 84 L110 62 C109 50 101 42 90 42 C83 42 79 45 73 45 L55 45 C49 45 45 42 38 42 Z" fill="white"/>
+      <g fill="black">
+        <rect x="39" y="53" width="7" height="24" rx="3"/>
+        <rect x="30.5" y="61.5" width="24" height="7" rx="3"/>
+        <circle cx="87" cy="55" r="3.2"/>
+        <circle cx="97" cy="65" r="3.2"/>
+        <circle cx="87" cy="75" r="3.2"/>
+        <circle cx="77" cy="65" r="3.2"/>
+        <circle cx="57" cy="55" r="2.4"/>
+        <circle cx="71" cy="55" r="2.4"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="128" height="128" fill="white" mask="url(#pad)"/>
+</svg>
