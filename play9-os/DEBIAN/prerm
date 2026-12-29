@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+
+# Stop the play9-os units when the package is removed.
+# Pattern follows dh_installsystemd output, written by hand.
+if [ -z "${DPKG_ROOT:-}" ] && [ "$1" = remove ] && [ -d /run/systemd/system ]; then
+    deb-systemd-invoke stop xross9Server.service xross9Client.service play9-os-Keylistener.service >/dev/null || true
+fi

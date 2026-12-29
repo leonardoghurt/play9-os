@@ -1,0 +1,14 @@
+#!/bin/sh
+set -e
+
+# Reload systemd after removal and drop the enablement state on purge.
+# Pattern follows dh_installsystemd output, written by hand.
+if [ "$1" = remove ] && [ -d /run/systemd/system ]; then
+    systemctl --system daemon-reload >/dev/null || true
+fi
+
+if [ "$1" = purge ]; then
+    if command -v deb-systemd-helper >/dev/null 2>&1; then
+        deb-systemd-helper purge xross9Server.service xross9Client.service play9-os-Keylistener.service >/dev/null || true
+    fi
+fi
