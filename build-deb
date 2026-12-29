@@ -1,0 +1,29 @@
+#!/bin/sh
+set -eu
+
+# Directorio donde está este script (funciona desde cualquier cwd)
+SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+PKG_DIR="$SCRIPT_DIR/play9-os"
+CONTROL="$PKG_DIR/DEBIAN/control"
+
+if [ ! -f "$CONTROL" ]; then
+    echo "error: no se encontró $CONTROL" >&2
+    exit 1
+fi
+
+PACKAGE=$(awk '/^Package:/{print $2; exit}' "$CONTROL")
+VERSION=$(awk '/^Version:/{print $2; exit}' "$CONTROL")
+ARCH=$(awk '/^Architecture:/{print $2; exit}' "$CONTROL")
+
+if [ -z "${PACKAGE:-}" ] || [ -z "${VERSION:-}" ] || [ -z "${ARCH:-}" ]; then
+    echo "error: Package, Version o Architecture faltan en $CONTROL" >&2
+    exit 1
+fi
+
+# Nombre solicitado: play9-os-<version>-<arch>.deb
+# (usar $PACKAGE en vez de literal mantiene el script correcto si cambia el nombre)
+OUTPUT="$SCRIPT_DIR/${PACKAGE}-${VERSION}-${ARCH}.deb"
+
+dpkg-deb --build --root-owner-group "$PKG_DIR" "$OUTPUT"
+
+echo "Creado: $OUTPUT"

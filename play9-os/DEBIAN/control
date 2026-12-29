@@ -1,5 +1,5 @@
 Package: play9-os
-Version: 1.0.1-main
+Version: 1.0.1_main
 Architecture: all
 Maintainer: LTS-N <labtecsev.n@gmail.com>
 Depends: cage, chromium, python3, systemd, python3-bottle, mednafen
