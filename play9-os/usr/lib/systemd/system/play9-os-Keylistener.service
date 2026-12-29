@@ -1,0 +1,11 @@
+[Unit]
+Description=play9-os Keylistener
+
+[Service]
+Type=simple
+ExecStart=/usr/lib/play9-os/service-endpoints/play9-os-Keylistener
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

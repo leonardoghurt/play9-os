@@ -1,0 +1,20 @@
+#!/bin/sh
+set -e
+
+case "$1" in
+  configure)
+    if [ -d /run/systemd/system ]; then
+      systemctl daemon-reload || true
+      systemctl enable xross9Server.service xross9Client.service play9-os-Keylistener.service
+      systemctl restart xross9Server.service xross9Client.service play9-os-Keylistener.service || true
+    fi
+    ;;
+  abort-upgrade|abort-remove|abort-deconfigure)
+    ;;
+  *)
+    echo "postinst called with an unknown argument '$1'" >&2
+    exit 1
+    ;;
+esac
+
+exit 0

@@ -1,0 +1,2 @@
+#!/bin/sh
+cage -- chromium --kiosk --noerrdialogs http://localhost:8000

@@ -1,0 +1,13 @@
+[Unit]
+Description=xross9 Client 
+After=xross9Server.service
+Wants=xross9Server.service
+
+[Service]
+Type=simple
+ExecStart=/usr/lib/play9-os/service-endpoints/xross9Client
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

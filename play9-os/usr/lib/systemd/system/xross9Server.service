@@ -1,0 +1,15 @@
+[Unit]
+Description=xross9 Server
+After=network.target
+
+[Service]
+Type=simple
+# El endpoint hace `cd ../../xross9`, relativo a su propio directorio:
+# debe ejecutarse desde service-endpoints/ para servir /usr/lib/xross9.
+WorkingDirectory=/usr/lib/play9-os/service-endpoints
+ExecStart=/usr/lib/play9-os/service-endpoints/xross9Server
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
